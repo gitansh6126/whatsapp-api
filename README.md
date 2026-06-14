@@ -1,3 +1,9 @@
+for future push 
+git remote add origin 
+git branch -M main
+git push -u origin main
+
+
 # Baileys WhatsApp Send API
 
 Developed by Mohammad Rameez Imdad (Rameez Scripts)
